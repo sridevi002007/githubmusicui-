@@ -1,0 +1,44 @@
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #020617, #0f172a);
+    font-family: Arial, sans-serif;
+}
+
+.music-player {
+    width: 350px;
+    background: #020617;
+    color: #e0f2fe;
+    padding: 25px;
+    border-radius: 22px;
+    box-shadow: 0 0 30px rgba(34,211,238,0.6);
+}
+
+.album-art {
+    width: 200px;
+    height: 200px;
+    background-image: url("pic.jpeg");
+    background-size: cover;
+    background-position: center;
+    border-radius: 18px;
+    border: 2px solid #22d3ee;
+}
+
+.song-info p {
+    color: #22d3ee;
+}
+
+.progress-container {
+    background: #0f172a;
+}
+
+.progress {
+    background: linear-gradient(90deg, #22d3ee, #a855f7);
+}
+
+.controls button {
+    background: #020617;
+    color: #22d3ee;
+}
